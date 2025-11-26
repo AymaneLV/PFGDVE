@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aymane Laffigh | Video Editor & Graphic Designer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Aymane<span>Laffigh</span></a>
+            <ul class="nav-links" id="desktopNavLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <div class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-btn" id="closeMenu">
+            <i class="fas fa-times"></i>
+        </button>
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="theme-toggle" id="mobileThemeToggle">
+            <i class="fas fa-moon"></i>
+        </div>
+    </div>
+
+    
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1>I'm Aymane, <span class="typewriter-container"><span class="typewriter-text" id="typewriterText">Graphic Designer</span></span></h1>
+                <p>I transform ideas into compelling visual experiences through expert video editing and striking graphic design. Let's create something extraordinary together.</p>
+                <a href="#work" class="btn">View My Work</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-container">
+                <div class="about-image slide-in-left">
+                    <img src="assets/images/profile.png" alt="Aymane Laffigh">
+                </div>
+                <div class="about-content slide-in-right">
+                    <h2>About Me</h2>
+                    <p>I'm a passionate video editor and graphic designer with over 8 years of experience creating compelling visual content for brands, agencies, and individual clients. My journey started in film school where I fell in love with the art of visual storytelling.</p>
+                    <p>I specialize in creating engaging video content and striking visual designs that capture attention and communicate brand messages effectively. My approach combines technical expertise with creative vision to deliver results that exceed expectations.</p>
+                    
+                    <h3 style="margin: 25px 0 15px;">Technologies & Tools</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Adobe Premiere Pro</span>
+                        <span class="tech-tag">After Effects</span>
+                        <span class="tech-tag">Photoshop</span>
+                        <span class="tech-tag">Illustrator</span>
+                        <span class="tech-tag">Final Cut Pro</span>
+                        <span class="tech-tag">DaVinci Resolve</span>
+                        <span class="tech-tag">Cinema 4D</span>
+                        <span class="tech-tag">Figma</span>
+                    </div>
+                    
+                    
+                    <a href="assets/pdf/resume.pdf" class="download-btn" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-download"></i> Download Resume/CV
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="work" id="work">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Portfolio</h2>
+                <p>A curated selection of my recent video editing and graphic design projects</p>
+            </div>
+            
+            <div class="work-tabs">
+                <button class="tab-btn active" data-tab="video">Video Editing</button>
+                <button class="tab-btn" data-tab="graphic">Graphic Design</button>
+            </div>
+            
+            <div class="tab-content active" id="video-tab">
+                <div class="category-filters">
+                    <div class="filter-scroll-container">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="ugc">UGC</button>
+                        <button class="filter-btn" data-filter="short-films">Short Films</button>
+                        <button class="filter-btn" data-filter="cinematics">Cinematics</button>
+                    </div>
+                </div>
+                
+                <div class="video-grid">
+                    
+                    <div class="group portfolio-item fade-in" data-category="ugc" onclick="openModal('https://drive.google.com/file/d/1_-H312yohCtEOk5BH_OVToTN8x5ewO1X/preview', 'Assurance - UGC', this)">
+                        <img src="assets/images/project1.jpg" alt="Assurance UGC" class="w-full h-full object-cover">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="portfolio-category">Color Grading / Editing</span>
+                                <h3 class="portfolio-title">Assurance - UGC</h3>
+                            </div>
+                        </div>
+                        
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+
+                    
+                    <div class="group portfolio-item fade-in" data-category="ugc" onclick="openModal('https://drive.google.com/file/d/1ZxOpc_694iid_oHv_zp1ZQ_CxgMCUhLy/preview', 'Assurance 02 - UGC', this)">
+                        <img src="assets/images/project1.jpg" alt="Assurance 02 UGC" class="w-full h-full object-cover">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="portfolio-category">Color Grading / Editing</span>
+                                <h3 class="portfolio-title">Assurance 02 - UGC</h3>
+                            </div>
+                        </div>
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+
+                    
+                    <div class="group portfolio-item fade-in" data-category="ugc" onclick="openModal('https://drive.google.com/file/d/1HpzWbz-EouO9d80fr911UO4gb0c5F6MF/preview', 'ENAM - UGC', this)">
+                        <img src="assets/images/project2.jpg" alt="ENAM UGC" class="w-full h-full object-cover">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="portfolio-category">Color Grading / Editing</span>
+                                <h3 class="portfolio-title">ENAM - UGC</h3>
+                            </div>
+                        </div>
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+
+                    
+                    <div class="group portfolio-item fade-in" data-category="cinematics" onclick="openModal('https://drive.google.com/file/d/1DhN8TZxaPFthULy_nEN1MZMRmY3dCNfS/preview', 'Cinematic - UGC', this)">
+                        <img src="assets/images/project3.jpg" alt="Cinematic UGC" class="w-full h-full object-cover">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="portfolio-category">Color Grading / Editing</span>
+                                <h3 class="portfolio-title">Cinematic - UGC</h3>
+                            </div>
+                        </div>
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+
+                    
+                    <div class="group portfolio-item full-width-item fade-in" data-category="short-films" onclick="openModal('https://drive.google.com/file/d/1NBatredCD-KRqv30Wqgm61pJ6HGMPdip/preview', 'Q&A - UGC', this)">
+                        <img src="assets/images/project4.jpg" alt="Q&A UGC" class="w-full h-full object-cover">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="portfolio-category">Color Grading / Editing</span>
+                                <h3 class="portfolio-title">Q&A - UGC</h3>
+                            </div>
+                        </div>
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="graphic-tab">
+                <div class="category-filters">
+                    <div class="filter-scroll-container">
+                        <button class="filter-btn active" data-filter="all">All Projects</button>
+                        <button class="filter-btn" data-filter="branding">Branding</button>
+                        <button class="filter-btn" data-filter="print">Print Design</button>
+                        <button class="filter-btn" data-filter="digital">Digital Art</button>
+                    </div>
+                </div>
+                
+                <div class="graphic-grid">
+                    <div class="graphic-item fade-in" data-category="branding">
+                        <img src="assets/images/design1.jpg" alt="Brand Identity" class="graphic-item-img">
+                        <div class="graphic-item-content">
+                            <h3>Brand Identity</h3>
+                            <p>Complete visual identity for a luxury fashion brand, including logo and brand guidelines.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="graphic-item fade-in" data-category="print">
+                        <img src="assets/images/design2.jpg" alt="Poster Design" class="graphic-item-img">
+                        <div class="graphic-item-content">
+                            <h3>Event Poster Series</h3>
+                            <p>A set of bold, typography-focused posters for a music festival.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="graphic-item fade-in" data-category="digital">
+                        <img src="assets/images/design3.jpg" alt="Digital Art" class="graphic-item-img">
+                        <div class="graphic-item-content">
+                            <h3>Digital Illustration</h3>
+                            <p>A series of surreal digital artworks exploring themes of nature and technology.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Services</h2>
+                <p>Comprehensive creative solutions tailored to your vision and brand</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3>Video Editing</h3>
+                    <p>Professional editing for commercials, music videos, documentaries, and corporate content with cinematic quality.</p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <h3>Motion Graphics</h3>
+                    <p>Dynamic animations, title sequences, and visual effects that bring your story to life.</p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>Stunning visuals for branding, marketing materials, social media, and print media.</p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>Brand Identity</h3>
+                    <p>Complete brand development including logos, style guides, and visual systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Let's Connect</h2>
+                <p>Ready to bring your vision to life? Get in touch to discuss your project</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info slide-in-left">
+                    <h3>Start a Conversation</h3>
+                    <p>I'm always excited to collaborate on new projects. Whether you need video editing, motion graphics, or brand design, let's create something amazing together.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@aymanelaffigh.com</span>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>New York, NY</span>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-vimeo-v"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form slide-in-right">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" required>
+                                <option value="" disabled selected>Select Project Type</option>
+                                <option value="video-editing">Video Editing</option>
+                                <option value="motion-graphics">Motion Graphics</option>
+                                <option value="graphic-design">Graphic Design</option>
+                                <option value="branding">Branding</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <a href="#" class="footer-logo">Aymane<span>Laffigh</span></a>
+                    <p>Transforming ideas into compelling visual experiences through expert video editing and striking graphic design. Let's create something extraordinary together.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                        <a href="#"><i class="fab fa-vimeo-v"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-container">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About Me</a>
+                        <a href="#work">Work</a>
+                        <a href="#services">Services</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="footer-services">
+                    <h3 class="footer-heading">Services</h3>
+                    <div class="footer-links">
+                        <a href="#">Video Editing</a>
+                        <a href="#">Motion Graphics</a>
+                        <a href="#">Graphic Design</a>
+                        <a href="#">Brand Identity</a>
+                    </div>
+                </div>
+                
+                <div class="footer-contact-container">
+                    <h3 class="footer-heading">Contact Info</h3>
+                    <div class="footer-contact">
+                        <div class="footer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@aymanelaffigh.com</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>New York, NY</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2023 Aymane Laffigh. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <div id="videoModal" class="fixed inset-0 z-[100] bg-black/95 backdrop-blur-md hidden flex items-center justify-center p-4 md:p-10 opacity-0 transition-opacity duration-300">
+        <div class="modal-content">
+            <button onclick="closeModal()" class="close-modal">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="w-full h-full flex items-center justify-center iframe-wrapper">
+                <iframe id="modalFrame" class="modal-frame" src="" title="Video Player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    
+    <div class="floating-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <!-- EmailJS SDK (required to send messages from the client) -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
