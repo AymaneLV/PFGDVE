@@ -228,6 +228,13 @@ window.openModal = function(url, title, el) {
     if (window.innerWidth <= 768) {
         modal.classList.add('mobile');
         if (modalContent) modalContent.classList.add('mobile');
+        if (window.innerWidth <= 420) {
+            modal.classList.add('fullscreen');
+            if (modalContent) modalContent.classList.add('fullscreen');
+        } else {
+            modal.classList.remove('fullscreen');
+            if (modalContent) modalContent.classList.remove('fullscreen');
+        }
     } else {
         modal.classList.remove('mobile');
         if (modalContent) modalContent.classList.remove('mobile');
@@ -249,6 +256,7 @@ window.closeModal = function() {
     modalFrame.src = '';
     document.body.style.overflow = 'auto';
     modal.classList.remove('mobile');
+    modal.classList.remove('fullscreen');
     const modalContent = document.querySelector('.modal-content');
     if (modalContent) modalContent.classList.remove('mobile');
     const wrapper = document.querySelector('.iframe-wrapper');
